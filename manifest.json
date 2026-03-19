@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Cinemateca Letterboxd Rating",
+  "version": "1.0",
+  "description": "Adds Letterboxd ratings to Cinemateca's programming page.",
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.cinemateca.pt/Programacao.aspx*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+
+  "host_permissions": [
+    "https://api.themoviedb.org/*",
+    "https://letterboxd.com/*"
+  ],
+
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["letterboxd-mac-icon.png"],
+      "matches": ["https://www.cinemateca.pt/*"]
+    }
+  ],
+  "browser_specific_settings": {
+   "gecko": {
+      "id": "cinemateca-ratings@eample.com"
+    }
+  }
+  
+}

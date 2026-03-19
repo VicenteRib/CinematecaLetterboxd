@@ -1,0 +1,16 @@
+#lb-rating-box a {
+  text-decoration: none;
+  color: #0b63c6;
+  font-size: 20px;
+}
+
+#lb-rating-box a:hover {
+  text-decoration: underline;
+}
+
+#lb-rating-box strong {
+  font-size: 30px;
+  color: #1e6fb3; /* pleasant blue */
+  font-weight: 600;
+  margin-right: 6px;
+}
